@@ -1,0 +1,15 @@
+# generated/
+
+This directory is created automatically by **DevOpsGPT** when the Terraform Generator tool runs.
+
+Each generation creates a timestamped sub-directory, for example:
+
+```
+generated/
+└── vpc-with-public-private-subnets_20240115_143022/
+    ├── main.tf
+    ├── variables.tf
+    └── outputs.tf
+```
+
+> **Note:** Do not manually edit files here; they are auto-generated. Re-run the tool to regenerate with updated parameters.
